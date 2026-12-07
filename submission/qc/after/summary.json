@@ -29,7 +29,7 @@
       "VISIBILITY_MIN"
     ],
     "guideline_version": "dms-lab-v1.1",
-    "annotation_version": "4f1934c9f8af,5f2ff403817d",
+    "annotation_version": "16e1061af3c7,1cb512f5801f,4e9dd2cbcae5,4f1934c9f8af,5f2ff403817d,99157926207d",
     "by_modality": {
       "synthetic_rgb": 1,
       "n/a": 2
@@ -41,16 +41,16 @@
     "by_annotator": "n/a (set annotator_id in assignments.csv)"
   },
   "units_checked": {
-    "clips": 1,
-    "state_frames": 480,
-    "state_frames_visible": 480,
-    "state_frames_unknown_any": 8,
-    "events": 4,
-    "events_confirmed": 3,
+    "clips": 3,
+    "state_frames": 1440,
+    "state_frames_visible": 1440,
+    "state_frames_unknown_any": 16,
+    "events": 5,
+    "events_confirmed": 4,
     "events_pending": 1,
-    "landmark_images": 4,
-    "landmark_faces": 4,
-    "landmark_points": 200
+    "landmark_images": 12,
+    "landmark_faces": 12,
+    "landmark_points": 600
   },
   "flags_total": 3,
   "by_severity": {

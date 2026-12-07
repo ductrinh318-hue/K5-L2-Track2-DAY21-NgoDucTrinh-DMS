@@ -29,66 +29,67 @@
       "VISIBILITY_MIN"
     ],
     "guideline_version": "dms-lab-v1.1",
-    "annotation_version": "03366c44f879,fea207ec4e32",
+    "annotation_version": "16e1061af3c7,1cb512f5801f,4e9dd2cbcae5,4f1934c9f8af,5f2ff403817d,6fedaef4b5a1",
     "by_modality": {
-      "synthetic_rgb": 10,
-      "n/a": 1
+      "simulated_gray": 1,
+      "synthetic_rgb": 1,
+      "n/a": 2
     },
     "by_scenario": {
-      "fatigue": 10,
-      "n/a": 1
+      "distraction": 1,
+      "fatigue": 1,
+      "n/a": 2
     },
     "by_annotator": "n/a (set annotator_id in assignments.csv)"
   },
   "units_checked": {
-    "clips": 1,
-    "state_frames": 480,
-    "state_frames_visible": 480,
-    "state_frames_unknown_any": 8,
-    "events": 3,
-    "events_confirmed": 3,
-    "events_pending": 0,
-    "landmark_images": 4,
-    "landmark_faces": 4,
-    "landmark_points": 200
+    "clips": 3,
+    "state_frames": 1440,
+    "state_frames_visible": 1440,
+    "state_frames_unknown_any": 16,
+    "events": 5,
+    "events_confirmed": 4,
+    "events_pending": 1,
+    "landmark_images": 12,
+    "landmark_faces": 12,
+    "landmark_points": 600
   },
-  "flags_total": 11,
+  "flags_total": 4,
   "by_severity": {
     "blocker": 0,
-    "error": 5,
-    "review": 6
+    "error": 0,
+    "review": 4
   },
   "by_rule": {
-    "BAD_GROUP": 4,
-    "EVENT_STATE_CONFLICT": 1,
-    "EVENT_UNKNOWN": 3,
-    "UNKNOWN_NO_REASON": 3
+    "EVENT_DURATION": 1,
+    "REVIEW_FLAG": 1,
+    "VISIBILITY_MIN": 2
   },
   "by_rule_severity": {
-    "BAD_GROUP": {
-      "error": 4
+    "EVENT_DURATION": {
+      "review": 1
     },
-    "EVENT_STATE_CONFLICT": {
-      "error": 1
+    "REVIEW_FLAG": {
+      "review": 1
     },
-    "EVENT_UNKNOWN": {
-      "review": 3
-    },
-    "UNKNOWN_NO_REASON": {
-      "review": 3
+    "VISIBILITY_MIN": {
+      "review": 2
     }
   },
   "by_clip": {
-    "g01-c1": 10,
-    "g01-c1r": 1
+    "g01-c1": 1,
+    "g01-c1r": 2,
+    "g01-c2": 1
   },
   "by_modality": {
-    "synthetic_rgb": 10,
-    "n/a": 1
+    "simulated_gray": 1,
+    "synthetic_rgb": 1,
+    "n/a": 2
   },
   "by_scenario": {
-    "fatigue": 10,
-    "n/a": 1
+    "distraction": 1,
+    "fatigue": 1,
+    "n/a": 2
   },
   "confirmed_errors": 0,
   "blockers": 0,

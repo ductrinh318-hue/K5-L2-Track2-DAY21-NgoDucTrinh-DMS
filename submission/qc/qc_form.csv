@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,all,pass,,0 SCHEMA_ENUM / EYE_AGGREGATE_MISMATCH flags in reports/after,Gia,2026-12-07,68483fe04394
+A,A2,g01-c1,all,pass,,eye states normalized across 480 frames; 0 check errors,Gia,2026-12-07,68483fe04394
+A,A3,g01-c1,all,pass,,frames 140..147 asymmetric eye handled with unknown + review_reason=asymmetric,Gia,2026-12-07,68483fe04394
+A,A4,g01-c1,all,pass,,modality=synthetic_rgb recorded in clips.csv,Gia,2026-12-07,68483fe04394
+A,A5,g01-c1,all,pass,,0 REVIEW_FLAG on g01-c1; can_review=true set at 140..147 and 468..479,Gia,2026-12-07,68483fe04394
+A,A6,g01-c1,all,pass,,"3 synthetic faces, 150/150 points visible, 0 BAD_GROUP/VISIBILITY_MIN",Gia,2026-12-07,68483fe04394
+A,A7,g01-c1,all,pass,,overlap NME=0.00515; 149/150 points within tolerance vs -r2,Gia,2026-12-07,68483fe04394
+A,A8,g01-c1,all,pass,,"driver_id=drv-g01, role=driver, license=CC0-synthetic, perm-synth-0001",Gia,2026-12-07,68483fe04394
+B,B1,g01-c1,all,pass,,0 EVENT_RANGE flags; all events within 0..479,Gia,2026-12-07,68483fe04394
+B,B2,g01-c1,all,pass,,"confirmed eyes_closed events 20f, 19f, 20f >= 16f; 190..198 (9f) kept false",Gia,2026-12-07,68483fe04394
+B,B3,g01-c1,all,pass,,boundaries matched within <=3 frames vs -r2 for TP pairs,Gia,2026-12-07,68483fe04394
+B,B4,g01-c1,all,open,,1 FN event (230..248) vs -r2 in agreement.json; pending B adjudication,Gia,2026-12-07,68483fe04394
+B,B5,g01-c1,all,open,,"overlap measured (frame_error_rate=0.19375, F1=0.8); pending B adjudication",Gia,2026-12-07,68483fe04394
+B,B6,g01-c1,all,review_ok,EVENT_DURATION-af1e991e14,"468..479 (12f, partial_end=1) marked review_reason=partial_event -> pending",Gia,2026-12-07,68483fe04394
+B,B7,g01-c1,all,pass,,events consistent with export sha 5f2ff403817d & dms-lab-v1.1,Gia,2026-12-07,68483fe04394
+A,A6,g01-c1r,all,open,VISIBILITY_MIN-158a07e797;VISIBILITY_MIN-dc3e47d839,"50 pts (31 visible, 11 occluded, 8 outside); 0 visible in longmaytrai/phai pending review",Gia,2026-12-07,68483fe04394
+A,A7,g01-c1r,all,open,VISIBILITY_MIN-158a07e797;VISIBILITY_MIN-dc3e47d839,pending visual review of LaPa estimated occluded points,Gia,2026-12-07,68483fe04394
+A,A8,g01-c1r,all,pass,,"face_uid=g01-c1r-drv, LaPa-non-commercial-teaching, lapa-licence-teaching",Gia,2026-12-07,68483fe04394
+A,A1,g01-c2,all,pass,,480 frames valid enum; 0 SCHEMA_ENUM / EYE_AGGREGATE_MISMATCH,Gia,2026-12-07,68483fe04394
+A,A2,g01-c2,all,pass,,blink 331..340 (half/closed/half) within threshold; 0 check errors,Gia,2026-12-07,68483fe04394
+A,A3,g01-c2,all,pass,,frames 118..125 occlusion handled with occluded/unknown + review_reason=occlusion,Gia,2026-12-07,68483fe04394
+A,A4,g01-c2,all,pass,,modality=simulated_gray recorded honestly in clips.csv,Gia,2026-12-07,68483fe04394
+A,A5,g01-c2,all,fail_fixed,REVIEW_FLAG-9fc2b81365,fixed on CVAT task 20 frame 118..125 (can_review=true); 0 flags in reports/after,Gia,2026-12-07,68483fe04394
+A,A6,g01-c2,all,pass,,"3 synthetic faces, 150/150 points visible, 7 clusters grouped",Gia,2026-12-07,68483fe04394
+A,A7,g01-c2,all,pass,,0 geometry/coord/out-of-frame flags in reports/after,Gia,2026-12-07,68483fe04394
+A,A8,g01-c2,all,pass,,"driver_id=drv-g01, role=driver, license=CC0-synthetic, perm-synth-0001",Gia,2026-12-07,68483fe04394
+B,B1,g01-c2,all,pass,,0 EVENT_RANGE flags in 0..479,Gia,2026-12-07,68483fe04394
+B,B2,g01-c2,all,pass,,gaze=phone 267..295 is 29f (<30f threshold) so phone_event=false per guideline 4.2,Gia,2026-12-07,68483fe04394
+B,B3,g01-c2,all,pass,,0 EVENT_DURATION / EVENT_STATE_CONFLICT flags,Gia,2026-12-07,68483fe04394
+B,B4,g01-c2,all,pass,,0 missed/extra events flagged by checker,Gia,2026-12-07,68483fe04394
+B,B5,g01-c2,all,pass,,saved on CVAT task 20 and re-exported cleanly to exports/after,Gia,2026-12-07,68483fe04394
+B,B6,g01-c2,all,pass,,occlusion 118..125 handled without spurious event,Gia,2026-12-07,68483fe04394
+B,B7,g01-c2,all,pass,,events=0 consistent with export sha 99157926207d & dms-lab-v1.1,Gia,2026-12-07,68483fe04394
+A,A6,g01-c2r,all,pass,,"50 pts (34 visible, 16 outside eyes due to sunglasses); min visible met",Gia,2026-12-07,68483fe04394
+A,A7,g01-c2r,all,pass,,"single target face at ~(262,302) labeled; 0 check flags",Gia,2026-12-07,68483fe04394
+A,A8,g01-c2r,all,pass,,"face_uid=g01-c2r-drv, LaPa-non-commercial-teaching, lapa-licence-teaching",Gia,2026-12-07,68483fe04394
+A,A1,g01-c3,all,pass,,480 frames valid enum; 0 SCHEMA_ENUM / EYE_AGGREGATE_MISMATCH,Gia,2026-12-07,68483fe04394
+A,A2,g01-c3,all,pass,,frames 15..29 (15f closed) kept eyes_closed_event=false (<16f threshold),Gia,2026-12-07,68483fe04394
+A,A3,g01-c3,all,pass,,"occlusion intervals 70..99, 164..177, 217..246, 349..381 set event=unknown",Gia,2026-12-07,68483fe04394
+A,A4,g01-c3,all,pass,,modality=synthetic_rgb recorded in clips.csv,Gia,2026-12-07,68483fe04394
+A,A5,g01-c3,all,pass,,review_reason=occlusion and can_review=true set on all 4 unknown intervals,Gia,2026-12-07,68483fe04394
+A,A6,g01-c3,all,pass,,"3 synthetic faces, 150 pts (104 visible, 44 outside, 2 occluded), 0 VISIBILITY_MIN",Gia,2026-12-07,68483fe04394
+A,A7,g01-c3,all,pass,,0 coord/out-of-frame flags in reports/after,Gia,2026-12-07,68483fe04394
+A,A8,g01-c3,all,pass,,"driver_id=drv-g01, role=driver, license=CC0-synthetic, perm-synth-0001",Gia,2026-12-07,68483fe04394
+B,B1,g01-c3,all,pass,,0 EVENT_RANGE flags; yawn 282..311 inside 0..479,Gia,2026-12-07,68483fe04394
+B,B2,g01-c3,all,pass,,confirmed yawn 282..311 = 30f (>=30f threshold); 15..29 = 15f (<16f) excluded,Gia,2026-12-07,68483fe04394
+B,B3,g01-c3,all,pass,,0 EVENT_DURATION / EVENT_STATE_CONFLICT flags,Gia,2026-12-07,68483fe04394
+B,B4,g01-c3,all,pass,,0 missed/extra events flagged by checker,Gia,2026-12-07,68483fe04394
+B,B5,g01-c3,all,pass,,saved and exported cleanly in exports/before & exports/after,Gia,2026-12-07,68483fe04394
+B,B6,g01-c3,all,pass,,"unknown events set during occlusion intervals 70..99, 164..177, 217..246, 349..381",Gia,2026-12-07,68483fe04394
+B,B7,g01-c3,all,pass,,events consistent with export sha 4e9dd2cbcae5 & dms-lab-v1.1,Gia,2026-12-07,68483fe04394
+A,A6,g01-c3r,all,pass,,"50 pts (47 visible, 3 occluded); 0 check flags (note: 1 pt occluded reason=none)",Gia,2026-12-07,68483fe04394
+A,A7,g01-c3r,all,pass,,0 check flags in reports/after,Gia,2026-12-07,68483fe04394
+A,A8,g01-c3r,all,pass,,"face_uid=g01-c3r-drv, LaPa-non-commercial-teaching, lapa-licence-teaching",Gia,2026-12-07,68483fe04394
